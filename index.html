@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Address Book</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Address Book</h1>
+            <p>Manage your contacts easily</p>
+        </header>
+
+        <main>
+            <section class="card add-contact-section">
+                <h2>Add New Contact</h2>
+                <form id="add-contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="(123) 456-7890">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <button type="submit" class="btn-primary">Add Contact</button>
+                </form>
+            </section>
+
+            <section class="card search-section">
+                <h2>Search Contacts</h2>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search by name, phone, or email...">
+                </div>
+            </section>
+
+            <section class="card contact-list-section">
+                <h2>Your Contacts</h2>
+                <div class="contacts-grid" id="contacts-grid">
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
